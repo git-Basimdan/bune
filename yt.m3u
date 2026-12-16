@@ -1,138 +1,280 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="YT AI Film1",YT AI Film1
+#EXTINF:-1 tvg-name="YT AI Film1" group-title="film",YT AI Film1
 https://www.youtube.com/watch?v=KlSV7SPEg8c
 
-#EXTINF:-1 tvg-name="YT AI Film2",YT AI Film2
+#EXTINF:-1 tvg-name="YT AI Film2" group-title="film",YT AI Film2
 https://www.youtube.com/watch?v=c8Mx5zzUvug
 
-#EXTINF:-1 tvg-name="YT AI Film3",YT AI Film3
-https://www.youtube.com/watch?v=hIcXFrIv7K0
+#EXTINF:-1 tvg-name="YT AI Film3" group-title="film",YT AI Film3
+https://www.youtube.com/watch?v=urNCqnR5u2k
 
-#EXTINF:-1 tvg-name="YT AI Film4",YT AI Film4
+#EXTINF:-1 tvg-name="YT AI Film4" group-title="film",YT AI Film4
 https://www.youtube.com/watch?v=Tg69b25LTaA
 
-#EXTINF:-1 tvg-name="Music TR",Music TR
+#EXTINF:-1 tvg-name="YT AI Film5" group-title="film",YT AI Film5
+https://www.youtube.com/watch?v=YzLtUN-Ibss
+
+#EXTINF:-1 tvg-name="YT AI Film6" group-title="film",YT AI Film6
+https://www.youtube.com/watch?v=yO6cCZy9MuI
+
+#EXTINF:-1 tvg-name="YT AI Film7" group-title="film",YT AI Film7
+https://www.youtube.com/watch?v=t_ZZpszVM-Y
+
+#EXTINF:-1 tvg-name="YT AI Film8" group-title="film",YT AI Film8
+https://www.youtube.com/watch?v=J4DlJfBwqCg
+
+#EXTINF:-1 tvg-name="YT AI Film9" group-title="film",YT AI Film9
+https://www.youtube.com/watch?v=-U7ZBi3P8sE
+
+#EXTINF:-1 tvg-name="YT AI Film10" group-title="film",YT AI Film10
+https://www.youtube.com/watch?v=mAOfIQBFOck
+
+#EXTINF:-1 tvg-name="YT AI Film11" group-title="film",YT AI Film11
+https://www.youtube.com/watch?v=HozQj2TlGTw
+
+#EXTINF:-1 tvg-name="YT AI Film12" group-title="film",YT AI Film12
+https://www.youtube.com/watch?v=0zf8jMFZvP0
+
+#EXTINF:-1 tvg-name="YT AI Film13" group-title="film",YT AI Film13
+https://www.youtube.com/watch?v=-TaGzZV5MbU
+
+#EXTINF:-1 tvg-name="YT AI Film14" group-title="film",YT AI Film14
+https://www.youtube.com/watch?v=S1dzCK23O0s
+
+#EXTINF:-1 tvg-name="YT AI Film15" group-title="film",YT AI Film15
+https://www.youtube.com/watch?v=xHYF0noiVlA
+
+#EXTINF:-1 tvg-name="YT AI Film16" group-title="film",YT AI Film16
+https://www.youtube.com/watch?v=2di4ymOWJbQ
+
+#EXTINF:-1 tvg-name="YT AI Film17" group-title="film",YT AI Film17
+https://www.youtube.com/watch?v=RQNvf_7ef9A
+
+#EXTINF:-1 tvg-name="YT AI Film18" group-title="film",YT AI Film18
+https://www.youtube.com/watch?v=r4VRJNzKtiQ
+
+#EXTINF:-1 tvg-name="YT AI Film19" group-title="film",YT AI Film19
+https://www.youtube.com/watch?v=wsWrfYrLvbk
+
+#EXTINF:-1 tvg-name="YT AI Film20" group-title="film",YT AI Film20
+https://www.youtube.com/watch?v=kF8EpN3CGDI
+
+#EXTINF:-1 tvg-name="YT AI Film21" group-title="film",YT AI Film21
+https://www.youtube.com/watch?v=T1LafZHYrQg
+
+#EXTINF:-1 tvg-name="YT AI Film22" group-title="film",YT AI Film22
+https://www.youtube.com/watch?v=qxGy8Gym6VU
+
+#EXTINF:-1 tvg-name="YT AI Film23" group-title="film",YT AI Film23
+https://www.youtube.com/watch?v=eWLKzqOVRIk
+
+#EXTINF:-1 tvg-name="YT AI Film24" group-title="film",YT AI Film24
+https://www.youtube.com/watch?v=Oq_HcwG_kuI
+
+#EXTINF:-1 tvg-name="YT AI Film25" group-title="film",YT AI Film25
+https://www.youtube.com/watch?v=qdBiWGHLCmI
+
+#EXTINF:-1 tvg-name="YT AI Film26" group-title="film",YT AI Film26
+https://www.youtube.com/watch?v=VFKcrlr3RoU
+
+#EXTINF:-1 tvg-name="YT AI Film27" group-title="film",YT AI Film27
+https://www.youtube.com/watch?v=jRMP_zVdhew
+
+#EXTINF:-1 tvg-name="YT AI Film28" group-title="film",YT AI Film28
+https://www.youtube.com/watch?v=m8LXFNcTuP8
+
+#EXTINF:-1 tvg-name="YT AI Film29" group-title="film",YT AI Film29
+https://www.youtube.com/watch?v=Kzx8TplbeR0
+
+#EXTINF:-1 tvg-name="YT AI Film30" group-title="film",YT AI Film30
+https://www.youtube.com/watch?v=qJSSZMzN5JM
+
+#EXTINF:-1 tvg-name="YT AI Film31" group-title="film",YT AI Film31
+https://www.youtube.com/watch?v=wNSWvNFw424
+
+#EXTINF:-1 tvg-name="YT AI Film32" group-title="film",YT AI Film32
+https://www.youtube.com/watch?v=prVe-67RESA
+
+#EXTINF:-1 tvg-name="YT AI Film33" group-title="film",YT AI Film33
+https://www.youtube.com/watch?v=W-PhTBiJcwg
+
+#EXTINF:-1 tvg-name="YT AI Film34" group-title="film",YT AI Film34
+https://www.youtube.com/watch?v=rxm7cvsq874
+
+#EXTINF:-1 tvg-name="YT AI Film35" group-title="film",YT AI Film35
+https://www.youtube.com/watch?v=0G9B32YDcN4
+
+#EXTINF:-1 tvg-name="YT AI Film36" group-title="film",YT AI Film36
+https://www.youtube.com/watch?v=8Ucz8VAZRzk
+
+#EXTINF:-1 tvg-name="YT AI Film37" group-title="film",YT AI Film37
+https://www.youtube.com/watch?v=DI_ibVtcmr8
+
+#EXTINF:-1 tvg-name="YT AI Film38" group-title="film",YT AI Film38
+https://www.youtube.com/watch?v=I_3QLYXo6Bs
+
+#EXTINF:-1 tvg-name="YT AI Film39" group-title="film",YT AI Film39
+https://www.youtube.com/watch?v=inAWmslY4Ng
+
+#EXTINF:-1 tvg-name="YT AI Film40" group-title="film",YT AI Film40
+https://www.youtube.com/watch?v=csozPGJf79o
+
+#EXTINF:-1 tvg-name="YT AI Film41" group-title="film",YT AI Film41
+https://www.youtube.com/watch?v=eWnJGlH-gxY
+
+#EXTINF:-1 tvg-name="YT AI Film42" group-title="film",YT AI Film42
+https://www.youtube.com/watch?v=cApcGi6F6jA
+
+#EXTINF:-1 tvg-name="YT AI Film43" group-title="film",YT AI Film43
+https://www.youtube.com/watch?v=qMrSMOb94o4
+
+#EXTINF:-1 tvg-name="YT AI Film44" group-title="film",YT AI Film44
+https://www.youtube.com/watch?v=h0oYF2xe9_0
+
+#EXTINF:-1 tvg-name="YT AI Film45" group-title="film",YT AI Film45
+https://www.youtube.com/watch?v=kEdricvGGt8
+
+#EXTINF:-1 tvg-name="YT AI Film46" group-title="film",YT AI Film46
+https://www.youtube.com/watch?v=swcFWSf4czg
+
+#EXTINF:-1 tvg-name="YT AI Film47" group-title="film",YT AI Film47
+https://www.youtube.com/watch?v=DAa-BSPi0Cc
+
+#EXTINF:-1 tvg-name="YT AI Film48" group-title="film",YT AI Film48
+https://www.youtube.com/watch?v=n3o0xyNPU4g
+
+#EXTINF:-1 tvg-name="YT AI Film49" group-title="film",YT AI Film49
+https://www.youtube.com/watch?v=Z1phajgEuKk
+
+#EXTINF:-1 tvg-name="YT AI Film50" group-title="film",YT AI Film50
+https://www.youtube.com/watch?v=7ZqpFbhgTSE
+
+#EXTINF:-1 tvg-name="YT AI Film51" group-title="film",YT AI Film51
+https://www.youtube.com/watch?v=adA_NnLpeU8
+
+#EXTINF:-1 tvg-name="YT AI Film52" group-title="film",YT AI Film52
+https://www.youtube.com/watch?v=V_-WQCN3rCs
+
+#EXTINF:-1 tvg-name="Music TR" group-title="music",Music TR
 https://www.youtube.com/watch?v=4iYHaOKI3zA
 
-#EXTINF:-1 tvg-name="Music IT",Music IT
+#EXTINF:-1 tvg-name="Music IT" group-title="music",Music IT
 https://www.youtube.com/watch?v=8zb7CzdcQb0
 
-#EXTINF:-1 tvg-name="Music FR",Music FR
+#EXTINF:-1 tvg-name="Music FR" group-title="music",Music FR
 https://www.youtube.com/watch?v=gSlCIRWJzSE
 
-#EXTINF:-1 tvg-name="Test",Test 1
+#EXTINF:-1 tvg-name="Test 1" group-title="relaxing",Test 1
 https://www.youtube.com/watch?v=BS99Q62sByE
 
-#EXTINF:-1 tvg-name="Test",Test 2
+#EXTINF:-1 tvg-name="Test 2" group-title="relaxing",Test 2
 https://www.youtube.com/watch?v=oi4Aw-eJNrE
 
-#EXTINF:-1 tvg-name="Test",Test 3
+#EXTINF:-1 tvg-name="Test 3" group-title="relaxing",Test 3
 https://www.youtube.com/watch?v=7FlrBI1NcOQ
 
-#EXTINF:-1 tvg-name="Test",Test 4
+#EXTINF:-1 tvg-name="Test 4" group-title="relaxing",Test 4
 https://www.youtube.com/watch?v=i4uudES_eEI
 
-#EXTINF:-1 tvg-name="Test",Test 5
+#EXTINF:-1 tvg-name="Test 5" group-title="relaxing",Test 5
 https://www.youtube.com/watch?v=W1HscMvOddM
 
-#EXTINF:-1 tvg-name="Test",Test 6
+#EXTINF:-1 tvg-name="Test 6" group-title="relaxing",Test 6
 https://www.youtube.com/watch?v=ZcFu0yi-ZLQ
 
-#EXTINF:-1 tvg-name="Test",Test 7
+#EXTINF:-1 tvg-name="Test 7" group-title="relaxing",Test 7
 https://www.youtube.com/watch?v=UEQSkaqrMZA
 
-#EXTINF:-1 tvg-name="Test",Test 8
+#EXTINF:-1 tvg-name="Test 8" group-title="relaxing",Test 8
 https://www.youtube.com/watch?v=njX2bu-_Vw4
 
-#EXTINF:-1 tvg-name="Test",Test 9
+#EXTINF:-1 tvg-name="Test 9" group-title="relaxing",Test 9
 https://www.youtube.com/watch?v=DNLePGd1ggs
 
-#EXTINF:-1 tvg-name="Test",Test 10
+#EXTINF:-1 tvg-name="Test 10" group-title="relaxing",Test 10
 https://www.youtube.com/watch?v=QG5hZxfLscw
 
-#EXTINF:-1 tvg-name="Test",Test 11
+#EXTINF:-1 tvg-name="Test 11" group-title="relaxing",Test 11
 https://www.youtube.com/watch?v=2wYtJwDkKIk
 
-#EXTINF:-1 tvg-name="Test",Test 12
+#EXTINF:-1 tvg-name="Test 12" group-title="relaxing",Test 12
 https://www.youtube.com/watch?v=Ehv1-8-5JzA
 
-#EXTINF:-1 tvg-name="Test",Test 13
+#EXTINF:-1 tvg-name="Test 13" group-title="relaxing",Test 13
 https://www.youtube.com/watch?v=_iNDpR2EMs0
 
-#EXTINF:-1 tvg-name="Test",Test 14
+#EXTINF:-1 tvg-name="Test 14" group-title="relaxing",Test 14
 https://www.youtube.com/watch?v=UYmvFzDuO5k
 
-#EXTINF:-1 tvg-name="Test",Test 15
+#EXTINF:-1 tvg-name="Test 15" group-title="relaxing",Test 15
 https://www.youtube.com/watch?v=xHic2boj3DE
 
-#EXTINF:-1 tvg-name="Test",Test 16
+#EXTINF:-1 tvg-name="Test 16" group-title="relaxing",Test 16
 https://www.youtube.com/watch?v=bbOiAfwJrKA
 
-#EXTINF:-1 tvg-name="Test",Test 17
+#EXTINF:-1 tvg-name="Test 17" group-title="relaxing",Test 17
 https://www.youtube.com/watch?v=XPlD33fQEPs
 
-#EXTINF:-1 tvg-name="Test",Test 18
+#EXTINF:-1 tvg-name="Test 18" group-title="relaxing",Test 18
 https://www.youtube.com/watch?v=Aios7WuZSI8
 
-#EXTINF:-1 tvg-name="Test",Test 19
+#EXTINF:-1 tvg-name="Test 19" group-title="relaxing",Test 19
 https://www.youtube.com/watch?v=w_27mnEOFDc
 
-#EXTINF:-1 tvg-name="Test",Test 20
+#EXTINF:-1 tvg-name="Test 20" group-title="relaxing",Test 20
 https://www.youtube.com/watch?v=SoWrjw8dkKs
 
-#EXTINF:-1 tvg-name="Test",Test 21
+#EXTINF:-1 tvg-name="Test 21" group-title="relaxing",Test 21
 https://www.youtube.com/watch?v=xSqxgBuN4ac
 
-#EXTINF:-1 tvg-name="Test",Test 22
+#EXTINF:-1 tvg-name="Test 22" group-title="relaxing",Test 22
 https://www.youtube.com/watch?v=nK9d09fFSyc
 
-#EXTINF:-1 tvg-name="Test",Test 23
+#EXTINF:-1 tvg-name="Test 23" group-title="relaxing",Test 23
 https://www.youtube.com/watch?v=UFr05lYfV7U
 
-#EXTINF:-1 tvg-name="Test",Test 24
+#EXTINF:-1 tvg-name="Test 24" group-title="relaxing",Test 24
 https://www.youtube.com/watch?v=et7CCZcYV30
 
-#EXTINF:-1 tvg-name="Test",Test 25
+#EXTINF:-1 tvg-name="Test 25" group-title="relaxing",Test 25
 https://www.youtube.com/watch?v=qkdSSJRwflo
 
-#EXTINF:-1 tvg-name="Test",Test 26
+#EXTINF:-1 tvg-name="Test 26" group-title="relaxing",Test 26
 https://www.youtube.com/watch?v=KKp7hbKIN5k
 
-#EXTINF:-1 tvg-name="Test",Test 27
+#EXTINF:-1 tvg-name="Test 27" group-title="relaxing",Test 27
 https://www.youtube.com/watch?v=Wn0nS9sxlT0
 
-#EXTINF:-1 tvg-name="Test",Test 28
-https://www.youtube.com/watch?v=Ehv1-8-5JzA
-
-#EXTINF:-1 tvg-name="Test",Test 29
+#EXTINF:-1 tvg-name="Test 29" group-title="relaxing",Test 29
 https://www.youtube.com/watch?v=y569jrjxVYo
 
-#EXTINF:-1 tvg-name="Test",Test 30
+#EXTINF:-1 tvg-name="Test 30" group-title="relaxing",Test 30
 https://www.youtube.com/watch?v=toV7B5JGpvk
 
-#EXTINF:-1 tvg-name="Test",Test 31
+#EXTINF:-1 tvg-name="Test 31" group-title="relaxing",Test 31
 https://www.youtube.com/watch?v=rUaDfubTprM
 
-#EXTINF:-1 tvg-name="Test",Test 32
+#EXTINF:-1 tvg-name="Test 32" group-title="relaxing",Test 32
 https://www.youtube.com/watch?v=tzwcUsZvGS0
 
-#EXTINF:-1 tvg-name="Test",Test 33
+#EXTINF:-1 tvg-name="Test 33" group-title="relaxing",Test 33
 https://www.youtube.com/watch?v=k40SVmsNH_I
 
-#EXTINF:-1 tvg-name="Test",Test 34
+#EXTINF:-1 tvg-name="Test 34" group-title="relaxing",Test 34
 https://www.youtube.com/watch?v=E7GMiBiFF04
 
-#EXTINF:-1 tvg-name="Test",Test 35
+#EXTINF:-1 tvg-name="Test 35" group-title="relaxing",Test 35
 https://www.youtube.com/watch?v=bmxPhNlLzTQ
 
-#EXTINF:-1 tvg-name="Test",Test 36
+#EXTINF:-1 tvg-name="Test 36" group-title="relaxing",Test 36
 https://www.youtube.com/watch?v=5BNVxg3GPgE
 
-#EXTINF:-1 tvg-name="Test",Test 37
+#EXTINF:-1 tvg-name="Test 37" group-title="relaxing",Test 37
 https://www.youtube.com/watch?v=oRXYM01tOFM
 
-#EXTINF:-1 tvg-name="Test",Test 38
+#EXTINF:-1 tvg-name="Test 38" group-title="relaxing",Test 38
 https://www.youtube.com/watch?v=HcfwjtKH4O0
 
-#EXTINF:-1 tvg-name="Test",Test 39
+#EXTINF:-1 tvg-name="Test 39" group-title="relaxing",Test 39
 https://www.youtube.com/watch?v=GZra7Pqz-WA
+
